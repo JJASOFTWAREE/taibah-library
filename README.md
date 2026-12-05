@@ -10,8 +10,8 @@ in Mushaf order. `text` keeps the book's words; only typesetting marks were turn
 
 | File | Book | Source | Version | Licence |
 |---|---|---|---|---|
-| `saadi.ndjson.gz` | تيسير الكريم الرحمن — السعدي | [مركز تفسير للدراسات القرآنية](https://tafsir.net) — dataset [tafsircenter/tafsir-mcp-data](https://huggingface.co/datasets/tafsircenter/tafsir-mcp-data) | 2026-05-13 | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
-| `ibn_katheer.ndjson.gz` | تفسير القرآن العظيم — ابن كثير | same | 2026-05-13 | CC BY 4.0 |
+| `saadi.ndjson.gz` | تيسير الكريم الرحمن — السعدي | [مركز تفسير للدراسات القرآنية](https://tafsir.net) — dataset [tafsircenter/tafsir-mcp-data](https://huggingface.co/datasets/tafsircenter/tafsir-mcp-data) | 2026-05-13 (file 2026-12-05, release `tafsir-2`) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| `ibn_katheer.ndjson.gz` | تفسير القرآن العظيم — ابن كثير | same | 2026-05-13 (file 2026-12-05, release `tafsir-2`) | CC BY 4.0 |
 | `baghawi.ndjson.gz` | معالم التنزيل — البغوي | same | 2026-05-13 | CC BY 4.0 |
 | `tabari.ndjson.gz` | جامع البيان — الطبري | same | 2026-05-13 (file 2026-12-05, release `tafsir-2`) | CC BY 4.0 |
 | `jalalayn.ndjson.gz` | تفسير الجلالين | [الموسوعة القرآنية quranpedia.net](https://quranpedia.net) (OsoulCenter), book 272 | 2026-08-10 | Quranpedia data licence |
@@ -21,11 +21,12 @@ Changes made (as CC BY 4.0 asks us to say): the source tables were split into on
 described above; footnote marks were renumbered per ayah; al-Qurtubi's printed pages were cut at the book's own ayah
 headings. No words of the books were changed.
 
-Release `tafsir-2` (al-Tabari, file version 2026-12-05) also removes marks of the dataset's own production that are not
-the book's text: `[as1]`/`[as2]` and the note «أسانيد بدون هوامش هنا», «ممم بقية السابق ممم -[n]-_» and the closing «ممم» in
-footnotes, a stray «<», and the print's page-foot rule «__________». Manuscript notes «(*) …» that stood under that rule,
-and another edition's notes pasted after «---- الهوامش :» (26:56), were moved to the ayah's notes. One word swallowed by a
-mark was restored: 6:54 «وقد مضت ممم 1 لروايةُ» → «وقد مضت الروايةُ».
+Release `tafsir-2` (al-Sa'di, Ibn Kathir and al-Tabari, file version 2026-12-05) also removes marks of the dataset's
+own production that are not the books' text: in al-Tabari `[as1]`/`[as2]` and the note «أسانيد بدون هوامش هنا», «ممم بقية
+السابق ممم -[n]-_» and the closing «ممم» in footnotes, and a stray «<»; in al-Sa'di «[ممم تحتاج مزيد بحث]» and «ممم سقط»; in
+Ibn Kathir a stray «>»; and the print's page-foot rule «__________». Notes that stood under that rule («(*) …», «(1) …»),
+and another edition's notes pasted after «---- الهوامش :» (al-Tabari 26:56), were moved to the ayah's notes. One word
+swallowed by a mark was restored: al-Tabari 6:54 «وقد مضت ممم 1 لروايةُ» → «وقد مضت الروايةُ».
 
 Quranpedia's data is the work of the Quranpedia team; its licence allows republishing with credit to
 «الموسوعة القرآنية quranpedia.net», a link, and the dump's version (given above). Official source:
