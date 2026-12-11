@@ -1,6 +1,6 @@
 # Taibah library files
 
-Downloadable tafsir files used by the «مصحف طيبة» Quran app. Each file is gzip NDJSON: one header object
+Downloadable tafsir and translation files used by the «مصحف طيبة» Quran app. Each file is gzip NDJSON: one header object
 (`format`, `item`, `version`, `source`, `license`), then one array per ayah `[sura, aya, text, notes]` for all 6236 ayat,
 in Mushaf order. `text` keeps the book's words; only typesetting marks were turned into simple markup
 (`<span class='aya'>﴿…﴾</span>` for quoted Quran words, `<span class='fn'>n</span>` for a footnote mark whose note is in
@@ -31,5 +31,15 @@ swallowed by a mark was restored: al-Tabari 6:54 «وقد مضت ممم 1 لرو
 Quranpedia's data is the work of the Quranpedia team; its licence allows republishing with credit to
 «الموسوعة القرآنية quranpedia.net», a link, and the dump's version (given above). Official source:
 https://quranpedia.net and https://api.quranpedia.net only.
+
+## Translations
+
+| File | Translation | Source | Version | Licence |
+|---|---|---|---|---|
+| `malay_basmeih.ndjson.gz` | Malay translation of the meanings — Abdullah Muhammad Basmeih («Tafsir Pimpinan Ar-Rahman») | [الموسوعة القرآنية quranpedia.net](https://quranpedia.net) (OsoulCenter), book 13630, dump 2026-12-01; checked against [Tanzil](https://tanzil.net) `ms.basmeih` | 2026-12-11 (release `translation-1`) | Quranpedia data licence; Tanzil: unchanged, with credit to the translator and Tanzil.net |
+
+The translator's words are unchanged. The Quranpedia copy was compared word for word with Tanzil's copy of the same
+translation: 6229 of 6236 ayat agree, and in the 7 that differ the copy without the slip was kept (3:179, 4:140, 9:80
+«munafik»; 28:86 «Al-Quran»; 92:11 «apabila»; 95:1 and 97:1 without Arabic text inside the translation). `notes` is empty.
 
 Each release lists the SHA-256 of every file; the app checks it after download.
